@@ -1,0 +1,1 @@
+import{c as e,p as t}from"./utils-vXu1FFm-.js";var n=t(e(),1),r=n.createContext(null);function i(e){return n.useContext(r)}export{r as n,i as t};

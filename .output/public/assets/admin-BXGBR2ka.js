@@ -1,0 +1,1 @@
+import{s as e}from"./utils-vXu1FFm-.js";import{n as t}from"./Match-WyvOM5BM.js";import{t as n}from"./AppLayout-DBv9Rk0A.js";import{t as r}from"./ProtectedRoute-BgymghU1.js";var i=e();function a(){return(0,i.jsx)(r,{allowedRoles:[`admin`],children:(0,i.jsx)(n,{role:`admin`,children:(0,i.jsx)(t,{})})})}export{a as component};
